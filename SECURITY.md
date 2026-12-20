@@ -6,7 +6,8 @@ If you discover a security vulnerability within `confluence-cli`, please report 
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
-Instead, please report security issues by emailing security@atlassian.com or opening a private advisory on GitHub.
+Instead, please report security issues privately via a GitHub security advisory:
+https://github.com/4lexjm/confluence-cli/security/advisories/new
 
 When reporting, please provide:
 - A description of the vulnerability
