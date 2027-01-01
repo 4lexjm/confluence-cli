@@ -5,6 +5,7 @@ It is optimised for **AI agents** — providing structured JSON/YAML output, aut
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Go Report Card](https://goreportcard.com/badge/github.com/atlassian/confluence-cli)](https://goreportcard.com/report/github.com/atlassian/confluence-cli)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/4lexjm/confluence-cli/badge)](https://scorecard.dev/viewer/?uri=github.com/4lexjm/confluence-cli)
 
 ---
 
